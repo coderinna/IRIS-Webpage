@@ -1,14 +1,9 @@
-# 🌸 IRIS IRCd Webpage
+# IRIS IRCd Webpage
 
 <p align="center">
 
  <a href="https://iris.codetar.fi">IRIS WEBPAGE</a> 
-&nbsp;&nbsp;·&nbsp;&nbsp; <a href="LICENSE">LICENCE</a> &nbsp;&nbsp;·&nbsp;&nbsp; 
- <a href="https://iris.codetar.fi">IRIS WEBPAGE</a> 
-&nbsp;&nbsp;·&nbsp;&nbsp; <a href="./LICENCE">LICENCE</a> &nbsp;&nbsp;·&nbsp;&nbsp; 
-<a href="./NETWORK.md">IRIS DISTRIBUTED NETWORK</a> &nbsp;&nbsp;·&nbsp;&nbsp;
- <a href="./PROTOCOL.md">IRIS S2S PROTOCOL</a>
-  <a href="./SANASTO.md">SANASTO</a>
+&nbsp;&nbsp;·&nbsp;&nbsp; <a href="LICENSE">LICENCE</a> &nbsp;&nbsp;
   </p>
 
 
@@ -20,15 +15,6 @@ Sivusto esittelee **IRIS IRC -projektin**, johon kuuluvat **IRIS IRCd, IRIS S2S 
 
 
 IRIS on itse rakennettu IRC-daemon ja palvelinten välinen verkkoratkaisu, jossa perinteinen IRC yhdistyy moderniin hajautettuun verkkorakenteeseen IRIS S2S -protokollan ja sitä hyödyntävän verkkokerroksen kautta.
-
-## Projektin nykytila
-
-* Aloitus kehitysvuosi: 2026
-* Kehitystila: **Aktiivinen**
-* Verkon tila: **Suljetun yhteisön** käytössä tällä hetkellä
-* Repository: **Yksityinen**
-* Omistaja: Tämän repositorion omistaja
-* Kehittäjä: Tämän  repositorion omistaja
 
 
 ```text
