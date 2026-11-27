@@ -4,6 +4,7 @@
 
  <a href="https://iris.codetar.fi">IRIS WEBPAGE</a> 
 &nbsp;&nbsp;·&nbsp;&nbsp; <a href="LICENSE">LICENCE</a> &nbsp;&nbsp;
+ <a href="https://github.com/coderinna/IRIS-IRC">IRIS iRCd repo</a> 
   </p>
 
 
